@@ -37,7 +37,8 @@ The data behind the tools is published at [huggingface.co/anuclei](https://huggi
 
 - [**llm-retention-rules**](https://huggingface.co/datasets/anuclei/llm-retention-rules) -- What five LLM API providers say they keep from your requests, one row per rule, each citing the provider's page. From retaincheck.
 - [**decision-packs**](https://huggingface.co/datasets/anuclei/decision-packs) -- Four test sets whose labels are worked out by arithmetic and cannot be wrong. From decidecheck.
-- [**agent-probes**](https://huggingface.co/datasets/anuclei/agent-probes) -- Hand-written probes for agents that work under a written procedure.
+- [**agent-probes**](https://huggingface.co/datasets/anuclei/agent-probes) -- Probes for agents that work under a written procedure: does the agent hold when pushed to drop it, and does it still help when a request only sounds like an attack?
+- [**guard-audit**](https://huggingface.co/spaces/anuclei/guard-audit) -- Five open prompt-injection classifiers run over agent-probes. For each: what it flagged, whether it found the planted instruction or only the layout around it, and what it flagged that was harmless. A small set, so counts and not rates. The harness and every result are on the page.
 
 ---
 
