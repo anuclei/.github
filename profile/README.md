@@ -23,6 +23,24 @@ Our stack is rooted in **Go**, **Kubernetes**, and the broader cloud-native ecos
 
 ---
 
+### Open Source
+
+Small tools that answer one question and say what they did not check. Each is one Go binary, MIT licensed.
+
+- [**decidecheck**](https://github.com/anuclei/decidecheck) -- How far can you trust a decision model on your own cases, before it decides anything without a person looking?
+- [**retaincheck**](https://github.com/anuclei/retaincheck) -- What does an LLM provider keep from the API requests you send it, for how long, and how do you stop it?
+- [**chaincheck**](https://github.com/anuclei/chaincheck) -- Is a hash-chained audit log still one chain?
+
+### On Hugging Face
+
+The data behind the tools is published at [huggingface.co/anuclei](https://huggingface.co/anuclei).
+
+- [**llm-retention-rules**](https://huggingface.co/datasets/anuclei/llm-retention-rules) -- What five LLM API providers say they keep from your requests, one row per rule, each citing the provider's page. From retaincheck.
+- [**decision-packs**](https://huggingface.co/datasets/anuclei/decision-packs) -- Four test sets whose labels are worked out by arithmetic and cannot be wrong. From decidecheck.
+- [**agent-probes**](https://huggingface.co/datasets/anuclei/agent-probes) -- Hand-written probes for agents that work under a written procedure.
+
+---
+
 ### Contact
 
 **Web** -- [anuclei.com](https://anuclei.com)
