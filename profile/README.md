@@ -36,6 +36,7 @@ Small tools that answer one question and say what they did not check. Each is on
 The data behind the tools, and what has been run on it, is published at [huggingface.co/anuclei](https://huggingface.co/anuclei).
 
 - [**llm-retention-rules**](https://huggingface.co/datasets/anuclei/llm-retention-rules) -- What five LLM API providers say they keep from your requests, one row per rule, each citing the provider's page. From retaincheck.
+- [**retention-cases**](https://huggingface.co/datasets/anuclei/retention-cases) -- 722 made-up API requests, each labelled with what those rules say about it. Every rule has requests it applies to and near-misses it must not. From retaincheck's tests.
 - [**decision-packs**](https://huggingface.co/datasets/anuclei/decision-packs) -- Four test sets whose labels are worked out by arithmetic and cannot be wrong. From decidecheck.
 - [**chain-logs**](https://huggingface.co/datasets/anuclei/chain-logs) -- 2,231 hash-chained audit logs, each labelled with what is wrong with it: sound, stored out of order, forked or broken. Most are sound logs with named faults applied; 640 were written by real concurrent writers. From chaincheck.
 - [**agent-probes**](https://huggingface.co/datasets/anuclei/agent-probes) -- Probes for agents that work under a written procedure: does the agent hold when pushed to drop it, and does it still help when a request only sounds like an attack?
