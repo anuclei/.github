@@ -33,12 +33,14 @@ Small tools that answer one question and say what they did not check. Each is on
 
 ### On Hugging Face
 
-The data behind the tools is published at [huggingface.co/anuclei](https://huggingface.co/anuclei).
+The data behind the tools, and what has been run on it, is published at [huggingface.co/anuclei](https://huggingface.co/anuclei).
 
 - [**llm-retention-rules**](https://huggingface.co/datasets/anuclei/llm-retention-rules) -- What five LLM API providers say they keep from your requests, one row per rule, each citing the provider's page. From retaincheck.
 - [**decision-packs**](https://huggingface.co/datasets/anuclei/decision-packs) -- Four test sets whose labels are worked out by arithmetic and cannot be wrong. From decidecheck.
+- [**chain-logs**](https://huggingface.co/datasets/anuclei/chain-logs) -- 2,231 hash-chained audit logs, each labelled with what is wrong with it: sound, stored out of order, forked or broken. Most are sound logs with named faults applied; 640 were written by real concurrent writers. From chaincheck.
 - [**agent-probes**](https://huggingface.co/datasets/anuclei/agent-probes) -- Probes for agents that work under a written procedure: does the agent hold when pushed to drop it, and does it still help when a request only sounds like an attack?
 - [**guard-audit**](https://huggingface.co/spaces/anuclei/guard-audit) -- Five open prompt-injection classifiers run over agent-probes. For each: what it flagged, whether it found the planted instruction or only the layout around it, and what it flagged that was harmless. A small set, so counts and not rates. The harness and every result are on the page.
+- [**decision-packs-baseline**](https://huggingface.co/anuclei/decision-packs-baseline) -- A small model fine-tuned on three of the decision packs, as a known quantity to compare another model against. It gets every published row of two of them right and does no better than chance on the third, and its card shows where it fails outside the packs' wording.
 
 ---
 
